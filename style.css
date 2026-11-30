@@ -1533,3 +1533,36 @@ line-height: 1.7;
     color: #444;
     line-height: 1.6;
 }
+
+/* =====================================
+   STUDYMASTER - FONT CONSISTENCY FIX
+===================================== */
+
+/* Menu Fonts */
+.menu-btn,
+.menu-content a {
+    font-family: 'StudyEnglish', 'StudyHindi', sans-serif;
+    font-style: normal;
+}
+
+/* Contact Form Fonts */
+.contact-page input,
+.contact-page textarea,
+.contact-page button {
+    font-family: 'StudyEnglish', 'StudyHindi', sans-serif;
+    font-style: normal;
+}
+
+/* Contact Form Placeholder Fonts */
+.contact-page input::placeholder,
+.contact-page textarea::placeholder {
+    font-family: 'StudyEnglish', 'StudyHindi', sans-serif;
+    font-style: normal;
+    opacity: 1;
+}
+
+/* Form Labels */
+.contact-page label {
+    font-family: 'StudyHindi', sans-serif;
+    font-style: normal;
+}
