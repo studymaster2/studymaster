@@ -58,7 +58,7 @@ p, li, td, th {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: 'Segoe UI', sans-serif;
+      
     }
 
 html {
@@ -69,6 +69,7 @@ html {
     body {
       background-color: #f9f9f9;
       color: #333;
+	  font-family: 'StudyHindi', sans-serif;
     }
 
  
