@@ -1545,24 +1545,46 @@ line-height: 1.7;
     font-style: normal;
 }
 
-/* Contact Form Fonts */
-.contact-page input,
-.contact-page textarea,
-.contact-page button {
-    font-family: 'StudyEnglish', 'StudyHindi', sans-serif;
-    font-style: normal;
+
+/* =====================================
+   STUDYMASTER CONTACT FORM FONT FIX
+===================================== */
+
+/* Contact Form Font */
+#contact-form,
+#contact-form label,
+#contact-form input,
+#contact-form textarea,
+#contact-form button {
+    font-family: 'StudyEnglish', 'StudyHindi', sans-serif !important;
+    font-style: normal !important;
 }
 
-/* Contact Form Placeholder Fonts */
-.contact-page input::placeholder,
-.contact-page textarea::placeholder {
-    font-family: 'StudyEnglish', 'StudyHindi', sans-serif;
-    font-style: normal;
+/* Input and Textarea */
+#contact-form input,
+#contact-form textarea {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.5;
+}
+
+/* Placeholder */
+#contact-form input::placeholder,
+#contact-form textarea::placeholder {
+    font-family: 'StudyEnglish', 'StudyHindi', sans-serif !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
     opacity: 1;
 }
 
-/* Form Labels */
-.contact-page label {
-    font-family: 'StudyHindi', sans-serif;
-    font-style: normal;
+/* Labels */
+#contact-form label {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Submit Button */
+#contact-form button {
+    font-size: 16px !important;
+    font-weight: 600 !important;
 }
