@@ -1,4 +1,55 @@
 
+
+/* =====================================
+   STUDYMASTER SELF HOSTED VARIABLE FONTS
+===================================== */
+
+/* English Font */
+@font-face {
+    font-family: 'StudyEnglish';
+    src: url('fonts/merriweather.ttf') format('truetype');
+    font-weight: 300 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Hindi Font */
+@font-face {
+    font-family: 'StudyHindi';
+    src: url('fonts/noto-devanagari.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Default Website Font */
+body {
+    font-family: 'StudyHindi', sans-serif;
+}
+
+/* English Main Heading */
+.page-title h1 {
+    font-family: 'StudyEnglish', serif;
+    font-weight: 900;
+}
+
+/* Hindi Main Heading */
+.page-title h2 {
+    font-family: 'StudyHindi', sans-serif;
+    font-weight: 800;
+}
+
+/* Other Headings */
+h3, h4, h5, h6 {
+    font-family: 'StudyHindi', sans-serif;
+}
+
+/* Paragraph, Lists and Tables */
+p, li, td, th {
+    font-family: 'StudyHindi', sans-serif;
+}
+
+
 /* =========================================
    StudyMaster - Main Stylesheet
    ========================================= */
