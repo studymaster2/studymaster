@@ -420,8 +420,8 @@ p {
 
 table {
     width: 100%;
-    min-width: 600px;
-    max-width: none;
+    min-width: 0;
+    max-width: 100%;
     border-collapse: collapse;
     background-color: white;
 	table-layout: auto;
@@ -458,8 +458,8 @@ tr:nth-child(even) {
 
     table {
     width: 100%;
-    min-width: 600px;
-    max-width: none;
+    min-width: 0;
+    max-width: 100%;
     table-layout: auto;
 	}
 
