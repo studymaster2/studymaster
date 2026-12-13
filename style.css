@@ -457,7 +457,7 @@ tr:nth-child(even) {
     table {
         width: 100%;
         min-width: 0;
-        table-layout: fixed;
+        table-layout: auto;
     }
 
     th,
