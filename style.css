@@ -407,7 +407,6 @@ p {
     padding: 15px 18px;
     margin: 20px 0;
 }
-
 /* ---------- Tables ---------- */
 
 .table-container {
@@ -424,7 +423,7 @@ table {
     max-width: 100%;
     border-collapse: collapse;
     background-color: white;
-	table-layout: auto;
+    table-layout: auto;
 }
 
 th {
@@ -457,11 +456,11 @@ tr:nth-child(even) {
     }
 
     table {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    table-layout: auto;
-	}
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        table-layout: auto;
+    }
 
     th,
     td {
@@ -471,6 +470,7 @@ tr:nth-child(even) {
         overflow-wrap: anywhere;
     }
 }
+
 
 /* ---------- Links ---------- */
 
