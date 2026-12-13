@@ -419,8 +419,9 @@ p {
 }
 
 table {
-    width: max-content;
-    min-width: 0;
+    width: 100%;
+    min-width: 600px;
+    max-width: none;
     border-collapse: collapse;
     background-color: white;
 	table-layout: auto;
@@ -456,10 +457,11 @@ tr:nth-child(even) {
     }
 
     table {
-        width: max-content;
-        min-width: 0;
-        table-layout: auto;
-    }
+    width: 100%;
+    min-width: 600px;
+    max-width: none;
+    table-layout: auto;
+	}
 
     th,
     td {
