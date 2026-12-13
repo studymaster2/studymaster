@@ -420,7 +420,7 @@ p {
 
 table {
     width: max-content;
-    max-width: 100%;
+    min-width: 0;
     border-collapse: collapse;
     background-color: white;
 	table-layout: auto;
